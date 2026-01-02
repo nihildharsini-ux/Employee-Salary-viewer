@@ -5,7 +5,6 @@ To retrieve and display the salary of an employee using their employee ID throug
 Description:
 The user enters an employee ID, and the system retrieves the employee's salary from the database. Demonstrates SELECT queries, ResultSet processing, and Java console interaction. 
 
-Requirements:
 Java:
 •	Basic console input
 •	JDBC connection
