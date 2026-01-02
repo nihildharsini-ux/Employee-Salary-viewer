@@ -1,3 +1,4 @@
+Employee salary viewer
 
 Objective:
 To retrieve and display the salary of an employee using their employee ID through a JDBC program.
